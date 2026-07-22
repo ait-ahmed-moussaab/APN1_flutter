@@ -1,0 +1,20 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "APN1_flutter (Opera)",
+      "request": "launch",
+      "type": "dart",
+      "deviceId": "chrome",
+      "env": {
+        "CHROME_EXECUTABLE": "${env:LOCALAPPDATA}\\Programs\\Opera GX\\opera.exe"
+      }
+    },
+    {
+      "name": "APN1_flutter (Edge)",
+      "request": "launch",
+      "type": "dart",
+      "deviceId": "edge"
+    }
+  ]
+}

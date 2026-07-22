@@ -1,0 +1,96 @@
+# =============================================================================
+# À COMMITER (push) : lib/, test/, pubspec.yaml, web/, android/ (sources),
+#                     .vscode/ (config partagée), README, assets déclarés
+# NE PAS COMMITER : builds, caches, clés, fichiers machine locale
+# =============================================================================
+
+# --- Dart / Flutter / Pub (généré localement) ---
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+coverage/
+**/doc/api/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# --- Build web (régénérable avec `flutter build web`) ---
+build/web/
+
+# --- Android (artefacts + config locale) ---
+**/android/.gradle/
+**/android/captures/
+**/android/local.properties
+**/android/key.properties
+**/*.keystore
+**/*.jks
+**/android/app/debug/
+**/android/app/profile/
+**/android/app/release/
+
+# --- iOS / macOS (si ajoutés plus tard) ---
+**/ios/Pods/
+**/ios/.symlinks/
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.podspec
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/ephemeral/
+**/ios/Flutter/app.flx
+**/ios/Flutter/app.zip
+**/ios/Flutter/flutter_assets/
+**/ios/ServiceDefinitions.json
+**/ios/Runner/GeneratedPluginRegistrant.*
+**/macos/Flutter/ephemeral/
+
+# --- Windows / Linux desktop (si ajoutés plus tard) ---
+**/windows/flutter/ephemeral/
+**/linux/flutter/ephemeral/
+
+# --- IDE ---
+.idea/
+*.iml
+*.ipr
+*.iws
+*.swp
+*.swo
+*~
+
+# .vscode/ est gardé volontairement (launch.json, extensions recommandées)
+# Décommentez la ligne suivante si vous ne voulez pas partager la config VS Code :
+# .vscode/
+
+# --- OS ---
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# --- Secrets / environnement (ne jamais pousser) ---
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+credentials.json
+secrets.json
+
+# --- Logs & temporaires ---
+*.log
+*.class
+*.pyc
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# --- Symbolication / obfuscation ---
+app.*.symbols
+app.*.map.json
